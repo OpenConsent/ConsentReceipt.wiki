@@ -7,7 +7,7 @@ Deploy client and server side code base and web server into Heroku:
 
 <img width="619" alt="screen shot 2015-12-07 at 1 31 57 pm" src="https://cloud.githubusercontent.com/assets/6548199/12397384/d1565d26-be04-11e5-9af9-c75b0ab42856.png">
 	
-3.) Use cd command to go into  CISWG/ConsetReceipt/mvcr
+3.) Use cd command to go into ConsetReceipt/mvcr (cd consentreceipt/mvcr)
 
 4.) Now, we’ll make ‘mvcr’ as a local git repository (and later we will push them into remote) using git init command, as follows:
 
