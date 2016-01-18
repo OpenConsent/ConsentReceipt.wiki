@@ -45,4 +45,12 @@ Example: https://protected-brushlands-2917.herokuapp.com/
 <img width="634" alt="screen shot 2015-12-07 at 1 41 02 pm" src="https://cloud.githubusercontent.com/assets/6548199/12400262/e620fd3a-be16-11e5-8dbb-6ab07033dad0.png">
 
 13.) Create a Consent receipt to test that deployment is working at:
-https://still-caverns-2170.herokuapp.com/
+i.e. goto your new api install - for this example it is at :  https://protected-brushlands-2917.herokuapp.com/
+
+Then click on the create receipt button 
+
+<img width="634" alt="screen shot 2015-12-07 at 1 41 02 pm" src="https://cloud.githubusercontent.com/assets/6548199/12400325/3a721004-be17-11e5-9110-3bf2a6c66f4c.png">
+
+and a receipt should render on the right of the screen. 
+
+Congratulate yourself!! 
