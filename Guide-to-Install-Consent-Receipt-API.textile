@@ -42,7 +42,7 @@ Example: https://protected-brushlands-2917.herokuapp.com/
 
 12.) Make sure at least one instance of your just deployed server is running by applying the following command:
 
-<img width="634" alt="screen shot 2015-12-07 at 1 41 02 pm" src="https://cloud.githubusercontent.com/assets/8837791/11636019/f1e17c08-9ce7-11e5-8cc5-0db24f68d72d.png">
+<img width="634" alt="screen shot 2015-12-07 at 1 41 02 pm" src="https://cloud.githubusercontent.com/assets/6548199/12400262/e620fd3a-be16-11e5-8dbb-6ab07033dad0.png">
 
 13.) Create a Consent receipt to test that deployment is working at:
 https://still-caverns-2170.herokuapp.com/
