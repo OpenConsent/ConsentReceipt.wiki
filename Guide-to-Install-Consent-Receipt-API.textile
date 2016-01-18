@@ -29,7 +29,7 @@ https://toolbelt.heroku.com/
 
 8.) From mvcr directory where you currently are, login into heroku 
 
-<img width="378" alt="screen shot 2015-12-07 at 1 36 21 pm" src="https://cloud.githubusercontent.com/assets/8837791/11636009/e9371414-9ce7-11e5-9144-456a5564af01.png">
+<img width="378" alt="screen shot 2015-12-07 at 1 36 21 pm" src="https://cloud.githubusercontent.com/assets/6548199/12399372/923c0250-be11-11e5-9542-8bb2a0fed538.png">
 
 9.) Create heroku remote with git called ‘heroku-mvcr’ 
 
