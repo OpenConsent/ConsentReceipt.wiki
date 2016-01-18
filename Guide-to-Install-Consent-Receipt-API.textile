@@ -46,6 +46,7 @@ Example: https://protected-brushlands-2917.herokuapp.com/
 
 13.) Create a Consent receipt to test that deployment is working at:
 i.e. goto your new api install - for this example it is at :  https://protected-brushlands-2917.herokuapp.com/
+(which I changed to mvcr7.herokuapp.com after it was installed)
 
 Then click on the create receipt button 
 
