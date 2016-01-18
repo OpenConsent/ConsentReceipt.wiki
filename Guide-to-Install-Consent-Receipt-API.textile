@@ -21,9 +21,9 @@ This file is needed for heroku to build/deploy a node.js application as part of 
 
 6.) commit your repository but they are still in local repo:
 
-<img width="540" alt="screen shot 2015-12-07 at 1 36 16 pm" src="https://cloud.githubusercontent.com/assets/8837791/11636007/e459e6ba-9ce7-11e5-8706-848ef0e607be.png">
+<img width="540" alt="screen shot 2015-12-07 at 1 36 16 pm" src="https://cloud.githubusercontent.com/assets/6548199/12398218/1916da0a-be0a-11e5-8a0e-7a18d83fee47.png">
 
-7.) Create a git account if you dont already have one. Create a heroku account if you dont already have it. Download Heroku toolbelt from the location below:
+7.) Create a git account if you don't already have one. Create a heroku account if you don't already have it. Download Heroku toolbelt from the location below:
 
 https://toolbelt.heroku.com/
 
