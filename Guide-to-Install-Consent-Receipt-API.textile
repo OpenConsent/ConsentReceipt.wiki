@@ -35,7 +35,7 @@ https://toolbelt.heroku.com/
 
 10.) Push committed repo into that remote
 
-<img width="653" alt="screen shot 2015-12-07 at 1 40 52 pm" src="https://cloud.githubusercontent.com/assets/8837791/11636014/ee99a8a4-9ce7-11e5-96ca-8ec9a4b217f7.png">
+<img width="653" alt="screen shot 2015-12-07 at 1 40 52 pm" src="https://cloud.githubusercontent.com/assets/6548199/12400176/694c7208-be16-11e5-8175-3c55dde078a7.png">
 
 11.) Url to your App:
 Example: https://still-caverns-2170.herokuapp.com/
